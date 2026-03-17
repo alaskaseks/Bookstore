@@ -1,4 +1,4 @@
-﻿using Bookstore.Data;
+using Bookstore.Data;
 using Bookstore.Services;
 using Bookstore.Entities;
 
@@ -13,7 +13,7 @@ class Program
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         db.Database.EnsureCreated();
 
-        Console.WriteLine("=== bookstore v1.0 ===");
+        Console.WriteLine("=== bookstore ===");
 
         while (!auth.IsLoggedIn)
         {
